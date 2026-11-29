@@ -17,8 +17,8 @@ class Scheduler:
         self.appointments = []
 
     def add_appointment(self, appointment):
-        # add appointment to the list
-        self.appointments.append(appointment)
+        # use the booking method
+        self.book_appointment(appointment)
 
     def search_appointment(self, appointment_id):
         # search for an appointment by id
@@ -27,3 +27,23 @@ class Scheduler:
                 return appointment
 
         return None
+
+    def book_appointment(self, appointment):
+        # check if the requested slot is occupied
+        for existing in self.appointments:
+            if existing.day == appointment.day and existing.slot_number == appointment.slot_number:
+                print("Slot is already occupied")
+                return
+
+        self.appointments.append(appointment)
+        print("Appointment booked successfully")
+
+    def cancel_appointment(self, appointment_id):
+        # cancel appointment using its id
+        for appointment in self.appointments:
+            if appointment.appointment_id == appointment_id:
+                self.appointments.remove(appointment)
+                print("Appointment cancelled successfully")
+                return
+
+        print("Appointment not found")
