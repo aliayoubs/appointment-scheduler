@@ -1,4 +1,3 @@
-
 from appointment_search import Appointment
 
 
@@ -48,4 +47,3 @@ def load_appointments(scheduler):
 
     except FileNotFoundError:
         print("No saved appointments found.")
-
