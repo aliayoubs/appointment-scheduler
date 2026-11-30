@@ -37,9 +37,7 @@ def main():
                 print("Invalid slot number.")
                 continue
 
-            appointment = Appointment(
-                appointment_id, client_name, day, slot_number
-            )
+            appointment = Appointment(appointment_id, client_name, day, slot_number)
 
             scheduler.add_appointment(appointment)
 
@@ -70,9 +68,7 @@ def main():
                 continue
 
             new_slot = int(slot_input)
-            move_appointment(
-                scheduler, appointment_id, new_day, new_slot
-            )
+            move_appointment(scheduler, appointment_id, new_day, new_slot)
 
         elif choice == "5":
             appointment_id = input("Enter appointment ID: ")
