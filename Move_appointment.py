@@ -73,3 +73,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def move_appointment(scheduler, appointment_id, new_day, new_slot):
+    scheduler.move_appointment(appointment_id, new_day, new_slot)
