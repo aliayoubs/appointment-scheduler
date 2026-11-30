@@ -23,3 +23,51 @@ test 4: book an occupied slot
 - status: pass.
 
 ghadyalkraidy testing:
+
+Test 1: Display a daily schedule with booked and free slots
+
+* Input: Day: Monday. Appointments: ID 101 at slot 2, ID 102 at slot 3, and ID 103 at slot 6.
+* Expected output: Slots 2, 3, and 6 are displayed as booked. The remaining slots are displayed as free.
+* Expected calculation: The longest consecutive free period is 2 slots (slots 4–5 or 7–8).
+* Actual output: To be recorded after execution.
+* Status: Pending.
+
+Test 2: Display a schedule with no appointments
+
+* Input: Day: Tuesday. No appointments are booked.
+* Expected output: All 8 slots are displayed as free.
+* Expected calculation: The longest consecutive free period is 8 slots.
+* Actual output: To be recorded after execution.
+* Status: Pending.
+
+Test 3: Move an appointment to an available slot
+
+* Input: Appointment ID: 101, current day: Monday, current slot: 2. New day: Tuesday, new slot: 4.
+* Expected output: Appointment moved successfully.
+* Verification: Appointment 101 should now have Tuesday as its day and 4 as its slot.
+* Actual output: To be recorded after execution.
+* Status: Pending.
+
+Test 4: Move an appointment to an occupied slot
+
+* Input: Appointment ID: 101, current day: Monday, current slot: 2. Another appointment occupies Tuesday, slot 4. Try to move appointment 101 to Tuesday, slot 4.
+* Expected output: Slot is already occupied.
+* Verification: Appointment 101 should remain on Monday at slot 2.
+* Actual output: To be recorded after execution.
+* Status: Pending.
+
+Test 5: Move an appointment using an invalid slot number
+
+* Input: Appointment ID: 101, new day: Tuesday, new slot: 9.
+* Expected output: Invalid slot number.
+* Verification: The original appointment details should remain unchanged.
+* Actual output: To be recorded after execution.
+* Status: Pending.
+
+Test 6: Move an appointment that does not exist
+
+* Input: Appointment ID: 999, new day: Wednesday, new slot: 5.
+* Expected output: Appointment not found.
+* Verification: No appointment should be modified.
+* Actual output: To be recorded after execution.
+* Status: Pending.
