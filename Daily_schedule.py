@@ -44,3 +44,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+def display_daily_schedule(scheduler, day):
+    scheduler.display_schedule(day)
