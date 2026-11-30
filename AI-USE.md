@@ -49,3 +49,10 @@ overall, ai helped me with certain coding difficulties and gave me guidance thro
 
 
 student: ghady
+I used ChatGPT as a support tool during the project for the following purposes:
+
+- Checking grammar, spelling, and language errors in reports and project documentation\.
+- Suggesting clearer sentences and helping me construct some parts of the written explanations without producing the entire report\.
+- Suggesting test scenarios for the daily schedule display and appointment\-moving features\.
+- Helping me understand some GitHub features and how to use branches, commits, and integration steps, especially when I was unsure how to manage and combine the different branches during the project\.
+- Asking for programming hints and explanations when I was stuck on specific parts of the code, rather than requesting complete programs or entire code files\.
