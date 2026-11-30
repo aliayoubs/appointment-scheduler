@@ -1,15 +1,15 @@
-Student: Ali Ayoub
+student: ali ayoub
 
-AI Tool Used: ChatGPT
+i used ai during different parts of the project whenever i needed help understanding something or figuring out how to approach a task.
 
-I used ChatGPT as a learning and support tool during the development of this project. I completed most of the coding and implementation myself, and only used AI when I needed clarification or help understanding certain parts of the code.
+it helped me with some parts of the code, especially the save and load feature, where i needed to work with text files to save appointments and load them again later.
 
-I received limited assistance with a few lines of code, mainly when I encountered difficulties implementing specific features. The biggest help I received was with the Save and Load functionality.
+i also used ai to help connect all the python files (`main.py`, `appointment_search.py`, `daily_schedule.py`, `move_appointment.py`, and `saveload.py`). since each file handled a different feature, i needed help making them work together and use the same `scheduler` object. this included connecting the functions, passing the scheduler between files, and making sure all the features updated the same appointment list.
 
-For this part, I was not very familiar with how to store appointment information in a text file and retrieve it later. ChatGPT explained the process step by step, including how to use open(), the different file modes ("r" and "w"), how to write appointment details into a file, and how to read the information back and recreate the appointment objects.
+there were also times when i didn't know what to do next or how to solve a specific problem. i asked ai for ideas and suggestions, which helped me understand possible solutions and decide how to continue. sometimes, i also asked it to explain parts of the code or help me understand errors.
 
-Rather than simply receiving the code, I asked for explanations to understand how each part worked and how it connected to the concepts we learned in class.
+overall, ai helped me with certain coding difficulties and gave me guidance throughout the project, while also helping me understand how the different parts of the program work together.
 
-Overall, I used AI mainly to clarify concepts, understand errors, and learn how to implement certain parts of the project. I reviewed the code and used the explanations to help me understand my own implementation.
 
-Student: Ghady
+
+student: ghady
