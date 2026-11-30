@@ -1,6 +1,7 @@
-
 from appointment_search import Appointment, Scheduler
-from Save_Load import save_appointments, load_appointments
+from Daily_schedule import display_daily_schedule
+from Move_appointment import move_appointment
+from saveload import save_appointments, load_appointments
 
 
 def main():
@@ -57,7 +58,7 @@ def main():
 
         elif choice == "3":
             day = input("Enter day: ").capitalize()
-            scheduler.display_schedule(day)
+            display_daily_schedule(scheduler, day)
 
         elif choice == "4":
             appointment_id = input("Enter appointment ID: ")
@@ -69,8 +70,8 @@ def main():
                 continue
 
             new_slot = int(slot_input)
-            scheduler.move_appointment(
-                appointment_id, new_day, new_slot
+            move_appointment(
+                scheduler, appointment_id, new_day, new_slot
             )
 
         elif choice == "5":
