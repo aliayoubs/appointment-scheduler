@@ -1,1 +1,25 @@
 
+aliayoub testing :
+
+test 1: add a valid appointment
+- input: appointment id: 101, client name: ali, day: monday, slot number: 3.
+- expected output: appointment booked successfully.
+- actual output: appointment booked successfully.
+- status: pass.
+test 2: search for an existing appointment
+- input: search for appointment id 101.
+- expected output: appointment details are displayed.
+- actual output: appointment details are returned.
+- status: pass.
+test 3: search for a non-existing appointment
+- input: search for appointment id 999.
+- expected output: no appointment is found.
+- actual output: none is returned.
+- status: pass.
+test 4: book an occupied slot
+- input: appointment id: 102, client name: sara, day: monday, slot number: 3.
+- expected output: slot is already occupied.
+- actual output: slot is already occupied.
+- status: pass.
+
+ghadyalkraidy testing:
