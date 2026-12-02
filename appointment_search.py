@@ -9,6 +9,7 @@ class Appointment:
         self.client_name = client_name
         self.day = day
         self.slot_number = slot_number
+        
 
 
 class Scheduler:
@@ -104,7 +105,7 @@ class Scheduler:
         if len(self.appointments) == 0:
             print("No appointments found.")
             return
-
+#
         for appointment in self.appointments:
             print(
                 "ID:", appointment.appointment_id,
